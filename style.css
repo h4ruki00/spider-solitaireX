@@ -1,0 +1,155 @@
+body {
+  margin: 0;
+  background-color: #1a7a32;
+  font-family: sans-serif;
+}
+
+#top-area {
+  display: flex;
+  padding: 15px 30px;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+#buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#undo-button {
+  width: 80px;
+  height: 80px;
+  font-size: 30px;
+  border-radius: 5px;
+  background-color: #fbbc05;
+  border: none;
+  cursor: pointer;
+}
+
+#reset-button {
+  width: 80px;
+  height: 50px;
+  font-size: 15px;
+  padding: 10px;
+  background-color: red; /* 🔴 赤色に */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#stock-pile {
+  width: 160px;  /* 横幅に余裕を持たせる */
+  height: 120px;
+  margin-left: 100px;
+}
+
+.stock-card {
+  position: absolute;
+  width: 80px;
+  height: 120px;
+  top: 0 !important;
+}
+
+/* 横にずらす */
+.stock-card:nth-child(1) { left: 0px; }
+.stock-card:nth-child(2) { left: -20px; }
+.stock-card:nth-child(3) { left: -40px; }
+.stock-card:nth-child(4) { left: -60px; }
+.stock-card:nth-child(5) { left: -80px; }
+
+
+#completed-piles {
+  display: flex;
+  gap: 8px;
+  margin-left: 50px;
+}
+
+.completed {
+  width: 80px;
+  height: 120px;
+  border: 2px dashed rgba(255, 255, 255, 0.3);
+  border-radius: 5px;
+  background-color: rgba(255,255,255,0.05);
+}
+
+#stock-pile {
+  width: 80px;
+  height: 140px;
+  position: relative;
+}
+
+.stock-card {
+  position: absolute;
+  width: 80px;
+  height: 120px;
+}
+
+/* 下のゲームカードエリア */
+#game-board {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 0px;
+}
+
+.column {
+  width: 80px;
+  position: relative;
+}
+
+.card {
+  position: absolute;
+  width: 80px;
+  height: 120px;
+}
+/* ✅ 選択されたカードの強調表示（タップ・ダブルクリック選択） */
+.card.selected {
+  outline: 2px solid yellow;
+  box-shadow: 0 0 8px yellow;
+  border-radius: 4px;
+}
+
+/* ✅ 各列の最下部に置く透明な空列用ドロップ枠 */いらないかも
+.drop-zone {
+  position: absolute;
+  width: 80px;
+  height: 120px;
+  border: 2px dashed rgba(255, 255, 255, 0.3);
+  top: 0;
+  left: 0;
+  z-index: 0;
+  pointer-events: auto;
+
+  border-radius: 5px;
+  background-color: rgba(255,255,255,0.05);
+}
+
+/* ✅ 空列（.empty）にした列の視覚強調 */
+.column.empty {
+  width: 80px;
+  height: 120px;
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 2px dashed rgba(255, 255, 255, 0.2);
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#complete-message {
+  position: fixed;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 48px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 30px 60px;
+  border-radius: 10px;
+  border: 3px solid #444;
+  z-index: 1000;
+  text-align: center;
+}
+
+.hidden {
+  display: none;
+}

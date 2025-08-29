@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>スパイダーソリティア</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 上段 -->
+  <div id="top-area">
+    <div id="buttons">
+      <button id="reset-button">リセット</button>
+      <button id="undo-button">←</button>
+    </div>
+
+    <div id="completed-piles">
+      <!-- 完成置き場 8個 -->
+      <div class="completed"></div>
+      <div class="completed"></div>
+      <div class="completed"></div>
+      <div class="completed"></div>
+      <div class="completed"></div>
+      <div class="completed"></div>
+      <div class="completed"></div>
+      <div class="completed"></div>
+    </div>
+
+    <div id="stock-pile">
+      <!-- 山札を5枚重ねて表示 -->
+      <img src="img/images/back.png" class="stock-card" style="top: 0px;">
+      <img src="img/images/back.png" class="stock-card" style="top: 4px;">
+      <img src="img/images/back.png" class="stock-card" style="top: 8px;">
+      <img src="img/images/back.png" class="stock-card" style="top: 12px;">
+      <img src="img/images/back.png" class="stock-card" style="top: 16px;">
+    </div>
+  </div>
+  
+<div id="complete-message" class="hidden">🎉 クリア！ 🎉</div>
+
+  <!-- 下段：ゲームカード -->
+  <div id="game-board">
+    
+  <div class="column" id="col0"><div class="drop-zone"></div></div>
+  <div class="column" id="col1"><div class="drop-zone"></div></div>
+  <div class="column" id="col2"><div class="drop-zone"></div></div>
+  <div class="column" id="col3"><div class="drop-zone"></div></div>
+  <div class="column" id="col4"><div class="drop-zone"></div></div>
+  <div class="column" id="col5"><div class="drop-zone"></div></div>
+  <div class="column" id="col6"><div class="drop-zone"></div></div>
+  <div class="column" id="col7"><div class="drop-zone"></div></div>
+  <div class="column" id="col8"><div class="drop-zone"></div></div>
+  <div class="column" id="col9"><div class="drop-zone"></div></div>
+</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
